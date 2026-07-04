@@ -1,6 +1,10 @@
 from fastapi import FastAPI
 
+from app.routers import admin_auth
+
 app = FastAPI(title="AI Portal API")
+
+app.include_router(admin_auth.router, prefix="/api/admin/auth", tags=["admin-auth"])
 
 
 @app.get("/api/health")
