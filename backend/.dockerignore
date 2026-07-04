@@ -1,0 +1,8 @@
+.venv
+uploads
+*.db
+*.egg-info
+__pycache__
+**/__pycache__
+**/*.pyc
+tests

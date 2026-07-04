@@ -1,6 +1,7 @@
 .superpowers/
 backend/.venv/
 backend/uploads/
+backend/*.db
 backend/*.egg-info/
 __pycache__/
 *.py[cod]
@@ -10,3 +11,4 @@ frontend/dist/
 frontend/**/*.tsbuildinfo
 frontend/test-results/
 frontend/playwright-report/
+release/

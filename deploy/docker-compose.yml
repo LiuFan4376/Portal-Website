@@ -1,6 +1,7 @@
 services:
   mysql:
     image: mysql:8.4
+    platform: ${DOCKER_PLATFORM:-linux/amd64}
     env_file: .env
     ports:
       - "3306:3306"
@@ -13,6 +14,8 @@ services:
       retries: 10
 
   backend:
+    image: ai-portal-backend:latest
+    platform: ${DOCKER_PLATFORM:-linux/amd64}
     build:
       context: ../backend
     env_file: .env
@@ -25,6 +28,8 @@ services:
       - "8000:8000"
 
   frontend:
+    image: ai-portal-frontend:latest
+    platform: ${DOCKER_PLATFORM:-linux/amd64}
     build:
       context: ..
       dockerfile: frontend/Dockerfile
