@@ -38,12 +38,12 @@ const router = createRouter({
         {
           path: 'recommendations',
           name: 'admin-recommendations',
-          component: () => import('../views/admin/AdminPlaceholder.vue')
+          component: () => import('../views/admin/AdminRecommendations.vue')
         },
         {
           path: 'settings',
           name: 'admin-settings',
-          component: () => import('../views/admin/AdminPlaceholder.vue')
+          component: () => import('../views/admin/AdminSettings.vue')
         }
       ]
     }
