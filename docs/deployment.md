@@ -73,3 +73,14 @@ docker compose exec backend python -m app.scripts.create_admin
 - 搜索可以按名称、简介、标签或场景找到应用。
 - 收藏刷新后仍保留。
 - 详情抽屉能打开，并包含应用入口 URL。
+
+## E2E 冒烟测试
+
+Playwright 配置使用本机 Microsoft Edge：
+
+```bash
+cd frontend
+npm run test:e2e
+```
+
+运行前需要确保后端、前端和数据库已启动，并已完成迁移与管理员初始化。
