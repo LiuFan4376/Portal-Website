@@ -42,3 +42,57 @@ class ApplicationDetailResponse(ApplicationSummaryResponse):
 
 class ApplicationListResponse(BaseModel):
     items: list[ApplicationSummaryResponse]
+
+
+class CategoryCreateRequest(BaseModel):
+    name: str
+    code: str
+    sort_order: int = 0
+    is_active: bool = True
+
+
+class CategoryUpdateRequest(CategoryCreateRequest):
+    pass
+
+
+class TagCreateRequest(BaseModel):
+    name: str
+    code: str
+    color: str | None = None
+    is_active: bool = True
+
+
+class TagUpdateRequest(TagCreateRequest):
+    pass
+
+
+class ApplicationCreateRequest(BaseModel):
+    name: str
+    entry_url: str
+    description: str | None = None
+    icon_url: str | None = None
+    category_id: str | None = None
+    tag_ids: list[str] = Field(default_factory=list)
+    scenario: str | None = None
+    usage_guide: str | None = None
+    status: str = "draft"
+    sort_order: int = 0
+    is_featured: bool = False
+    featured_order: int = 0
+
+
+class ApplicationUpdateRequest(ApplicationCreateRequest):
+    pass
+
+
+class ApplicationStatusRequest(BaseModel):
+    status: str
+
+
+class ApplicationSortRequest(BaseModel):
+    sort_order: int
+
+
+class ApplicationFeaturedRequest(BaseModel):
+    is_featured: bool
+    featured_order: int = 0

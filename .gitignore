@@ -1,5 +1,6 @@
 .superpowers/
 backend/.venv/
+backend/uploads/
 backend/*.egg-info/
 __pycache__/
 *.py[cod]
