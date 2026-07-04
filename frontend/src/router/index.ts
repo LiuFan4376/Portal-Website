@@ -23,17 +23,17 @@ const router = createRouter({
         {
           path: 'applications',
           name: 'admin-applications',
-          component: () => import('../views/admin/AdminPlaceholder.vue')
+          component: () => import('../views/admin/AdminApplications.vue')
         },
         {
           path: 'categories',
           name: 'admin-categories',
-          component: () => import('../views/admin/AdminPlaceholder.vue')
+          component: () => import('../views/admin/AdminCategories.vue')
         },
         {
           path: 'tags',
           name: 'admin-tags',
-          component: () => import('../views/admin/AdminPlaceholder.vue')
+          component: () => import('../views/admin/AdminTags.vue')
         },
         {
           path: 'recommendations',
